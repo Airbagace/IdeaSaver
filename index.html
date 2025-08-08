@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>Ideasaver AI</title>
+  <link rel="stylesheet" href="./style.css">
+
+</head>
+<body>
+<!-- partial:index.partial.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IdeaSaver.AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="mac-window">
+        <div class="mac-titlebar">
+            <div class="mac-buttons">
+                <div class="mac-button close"></div>
+                <div class="mac-button minimize"></div>
+                <div class="mac-button maximize"></div>
+            </div>
+            <div class="mac-title">IdeaSaver.AI</div>
+            <div class="mac-time" id="currentTime">10:41 AM</div>
+        </div>
+        
+        <div class="mac-content">
+            <div class="recording-indicator">
+                <div class="pulse-dot" id="pulseDot"></div>
+                <span id="statusText">Hold \ to record or ask about your ideas</span>
+            </div>
+            
+            <div class="voice-area">
+                <div class="mic-button" id="micButton">
+                    <div class="audio-wave" id="audioWave">
+                        <div class="wave-bar"></div>
+                        <div class="wave-bar"></div>
+                        <div class="wave-bar"></div>
+                        <div class="wave-bar"></div>
+                        <div class="wave-bar"></div>
+                    </div>
+                    <div class="tick-icon" id="tickIcon">✓</div>
+                </div>
+            </div>
+
+            <div class="input-area">
+                <textarea id="ideaInput" placeholder="Your captured ideas will appear here..." readonly></textarea>
+            </div>
+
+            <div class="action-buttons">
+                <button class="mac-btn save-btn" id="saveBtn">Save Idea</button>
+                <button class="mac-btn view-btn" id="viewBtn">View All</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Enhanced Ideas Panel -->
+    <div class="ideas-panel" id="ideasPanel">
+        <div class="mac-titlebar">
+            <div class="mac-buttons">
+                <div class="mac-button close" onclick="closeIdeasPanel()"></div>
+                <div class="mac-button minimize"></div>
+                <div class="mac-button maximize"></div>
+            </div>
+            <div class="mac-title">My Ideas</div>
+        </div>
+        
+        <div class="ideas-content" id="ideasContent">
+            <div class="empty-state">
+                <div class="empty-icon">💡</div>
+                <p>No ideas captured yet</p>
+                <small>Hold \ key to start recording</small>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+<!-- partial -->
+  <script  src="./script.js"></script>
+
+</body>
+</html>
